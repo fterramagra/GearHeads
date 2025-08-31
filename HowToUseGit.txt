@@ -1,0 +1,23 @@
+How to use Git:
+
+download git onto your computer
+
+locate directory where your file are stored from terminal. ~/Documents/2025_FLL
+
+From terminal type:
+git config --global user.name "Frank Terramagra"
+git config --global user.email frank.terramagra@gmail.com
+git config --global init.default branch main
+
+to get help for config type: git config -h or git help config
+
+Now initialize the folder
+git init   
+you'll see this: Initialized empty Git repository in /home/terra/Documents/2025_FLL/.git/
+
+to ignore a file create a new folder called .gitignore
+
+
+testing git
+
+
