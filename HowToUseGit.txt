@@ -17,6 +17,23 @@ you'll see this: Initialized empty Git repository in /home/terra/Documents/2025_
 
 to ignore a file create a new folder called .gitignore
 
-deleted message
+to commit a file:
+git commit <file name> or to commit all git commit --all
+
+to see what has changed:
+git diff
+
+
+Git has 3 environments:
+Working Files
+Staging Files
+Commit Files
+
+
+show all the git logs:
+git log -p
+
+Why make a branch? You make a branch when you want to make changes but keep it separate from the master branch. This is important so you don't damage the master branch. When you are happy with your changes you cam merge into the master branch.
+
 
 
