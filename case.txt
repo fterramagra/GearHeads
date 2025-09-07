@@ -1,0 +1,13 @@
+kebab-case           : my-script.sh          (no spaces, only dashes)
+
+snake_case           : my_script.py          (common practice)
+
+SCREAMING_SNAKE	     NUMBER_OF_DONUTS        (used in code for constants) KA Super snake (pi "3.14" is a constant)
+
+camelCase            : myScript.sh           (my go to)
+
+PascalCase           : MyScript.sh           (my go to)
+
+dot‑file (hidden)    : .myscript
+
+mixed‑kebab (action) : start-my-app.sh
