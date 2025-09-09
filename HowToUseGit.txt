@@ -18,7 +18,7 @@ you'll see this: Initialized empty Git repository in /home/terra/Documents/2025_
 to ignore a file create a new folder called .gitignore
 
 to commit a file:
-git commit <file name> or to commit all git commit --all
+git commit <file name> or to commit all git commit --all or use "."
 
 to see what has changed:
 git diff
