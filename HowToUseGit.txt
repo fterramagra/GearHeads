@@ -56,4 +56,9 @@ gh auth login
 Press Enter to open github.com in your browser...
 
 
+pwd print working directory
+
+
+
+
 
