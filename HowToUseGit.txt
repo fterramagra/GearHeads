@@ -58,7 +58,87 @@ Press Enter to open github.com in your browser...
 
 pwd print working directory
 
+_____________________________________________________________________________________________
 
+GitHub
+**Add the Github origin**
+git add origin https://github.com/fterramagra/GearHeads.git 
+
+**Did the origin work**
+git remote -v 
+
+**Pull from Github**
+git pull -u origin main
+
+**Create a new branch on your machine**
+git branch FrankRev1
+
+**Switch to your new branch FrankRev1**
+git checkout FrankRev1
+    or
+git switch FrankRev1
+
+**Verify your in the new branch**
+git branch
+
+**Make your changes as needed and save**
+
+**Push your new branch to git for review** New branch can be viewed by team members when everyone agrees on the changes we merge FrankRev1 with main.***
+
+git push origin FrankRev1
+
+
+
+___________________________________________________________________________________________
+
+** FrankRev1 looks good to save to main*** 
+
+🧭 Goal:
+
+Merge the changes in FrankRev1:file.txt into main:file.txt, keeping both sets of edits where possible.
+
+🪜 Step 1: Switch to the main branch
+
+You always merge into the branch you want to update.
+
+git checkout main
+
+🪜 Step 2: Make sure your branches are current
+git pull origin main
+git fetch origin FrankRev1
+
+🪜 Step 3: Merge only that file from the FrankRev1 branch
+
+This tells Git to bring the version of file.txt from frank into your current branch (main):
+
+git checkout FrankRev1 -- file.txt
+
+
+Now Git copies the version from frank into your working directory — but it doesn’t overwrite silently; it’ll mark conflicts if both changed.
+
+🪜 Step 4: If there’s a conflict, Git will tell you
+
+You’ll see something like this inside file.txt:
+
+<<<<<<< HEAD
+(this is from main)
+=======
+(this is from FrankRev1)
+>>>>>>> FrankRev1
+
+
+You just edit the file manually to combine the parts you want to keep.
+
+Then save and run:
+
+git add file.txt
+git commit -m "Merged file.txt from FrankRev1 into main"
+
+🪜 Step 5: Push your updated main branch
+git push origin main
+
+
+✅ Now file.txt in the main branch contains both sets of edits (or whichever combination you decided during the merge).
 
 
 
